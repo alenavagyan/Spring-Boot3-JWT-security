@@ -28,7 +28,7 @@ public class SecurityConfig {
                 .authorizeHttpRequests()
                 .requestMatchers("/api/v1/auth/**") //with these patterns all requests don't require authentication. As we don't have any business logic methods or endpoints, we can allow authentication of everything
                 .permitAll()
-                .anyRequest() //any other request quires
+                .anyRequest() //any other request requires
                 .authenticated()
                 .and()
                 .sessionManagement()
